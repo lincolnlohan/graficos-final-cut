@@ -1,0 +1,8 @@
+{
+  "rosto": [960, 410],
+  "pecas": [
+    {"id": "01", "nome": "Pilula de abertura", "inicio": 0.6, "fim": 4.8, "camera": []},
+    {"id": "02", "nome": "Antes de gravar", "inicio": 5.0, "fim": 20.6, "camera": [[5.0, 0.9, "N", "C"], [19.6, 0.9, "C", "N"]]},
+    {"id": "03", "nome": "Tres passos e quem faz o que", "inicio": 21.2, "fim": 36.0, "camera": [[21.2, 0.5, "N", "X"], [28.4, 0.7, "X", "C"], [35.0, 0.9, "C", "N"]]}
+  ]
+}

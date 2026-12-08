@@ -1,0 +1,28 @@
+/* SEU ESTILO MORA AQUI. Troque as cores e a fonte; o resto do projeto lê estas variáveis.
+   Para valer em todos os seus vídeos, salve uma cópia em ~/.graficos-final-cut/tema.css (o novo_projeto.py usa essa cópia).
+
+   Fonte: Inter, Montserrat, Outfit, Poppins, Roboto, Lato, Open Sans, Nunito e Oswald funcionam só pelo nome.
+   Para outra, ponha o arquivo em assets/fonts/ e descomente:
+   @font-face { font-family: "Minha Fonte"; src: url("assets/fonts/minha-fonte.ttf"); font-weight: 400 900; }            */
+:root {
+  --fonte: Inter;
+
+  --fundo-1: #343941;          /* fundo: canto de cima */
+  --fundo-2: #1A1D22;          /* fundo: canto de baixo */
+  --brilho: rgba(255, 255, 255, .13);
+  --pontos: rgba(255, 255, 255, .10);
+  --sobre-fundo: #FFFFFF;      /* texto direto no fundo */
+
+  --cartao: #FFFFFF;
+  --tinta: #1A1D22;            /* texto dentro dos cartões */
+  --tinta-fraca: #5F6672;
+  --superficie: #EEF0F3;       /* balões e campos dentro dos cartões */
+  --linha: #E3E6EA;
+
+  --destaque: #9CC9FF;         /* a cor da sua marca. Precisa ler bem com --destaque-tinta por cima */
+  --destaque-tinta: #14212F;
+  --certo: #1A8A53;
+  --errado: #C8402F;
+
+  --raio: 34px;                /* canto dos cartões */
+}
