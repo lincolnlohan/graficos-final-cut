@@ -91,7 +91,7 @@ Deu erro? Cole a mensagem no próprio Claude: com a skill aberta, ele consegue l
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT) e o modelo Whisper, da OpenAI: a transcrição.
 - [Tristen O'Brien](https://www.youtube.com/@Tristen_OBrien): a ideia da câmera que vira um cartão, com o gráfico ao lado, veio [deste vídeo](https://www.youtube.com/watch?v=A1ZZhWidkt0).
 - [Lucas Leite](https://github.com/LeiteZ/fluxo-de-edicao): o fluxo de edição com o Claude que me ajudou a organizar o meu. Vale conhecer, ele cobre a edição inteira.
-- A tela de passos embaçados também veio de uma referência que vi por aí.
+- The Memories Mom: a tela de passos embaçados, revelados um por um, veio de um vídeo desse canal.
 
 O código foi escrito com o Claude, a partir dos gráficos que uso no [meu canal](https://www.youtube.com/@olincolnlohan). Os efeitos sonoros são gerados por código, sem banco de sons.
 
